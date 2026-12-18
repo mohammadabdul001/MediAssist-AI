@@ -66,8 +66,8 @@ A modern, Netflix-style healthcare application with role-based authentication an
 ## 👥 Demo Accounts
 
 ### Admin Access
-- **Email**: `praveeshboddu2304@gmail.com`
-- **Password**: `Pr@1245`
+- **Email**: `xxx@gmail.com`
+- **Password**: `Parul@1245`
 
 ### Test Accounts
 - **Patient**: `patient@example.com` / `patient123`
